@@ -14,7 +14,7 @@ A fun and interactive Emoji Tic-Tac-Toe game built using HTML, CSS, and JavaScri
 ## 🛠️ Technologies Used
 - HTML5
 - CSS3
-- JavaScript (ES6)
+- JavaScript
 
 ## 🚀 How to Play
 1. Open the game in your browser.
